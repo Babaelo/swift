@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css"/>
+        <meta charset="UTF-8"/>
+        <meta class="viewport" content="width=device-width,initial scale1-0"/>
+        <title>card</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="images/soon.jpg" alt="logo" width="30"/>
+                
+                swiftcard</div>
+            <nav class="nav-links" id="navlink">
+                <a href="#contact">contact</a>
+                <a href="#service">Service</a>
+                <a href="#product">Product</a>
+                <a href="#about">About</a>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+            <div class="controls">
+                <button id="darkModeToggle">🌑</button>
+                <div id="cart"> Cart
+                    🛒 <span id="cartCount">0</span>
+                </div>
+            </div>
+          
+        </header>
+        <!--main website content-->
+        <section id="maincontent">
+
+             <!--Home Section-->
+             <section id="home" class="home-section">
+                <div class="hero-text">
+                     <h1>Welcome to SwiftCard</h1>
+                     <p>Elevate your tech lifestyle with curated gadgets at your fingertips.</p>
+                </div>
+             </section>
+             <!--About Section-->
+             <section id="about" class="about-section" >
+                <h2>About Us</h2>
+                <p>SwiftCard is your go-to store for the latest, smartest and sleekest gadgets.
+                    Our goal is to blend technology and style to help you live better.</p>
+             </section>
+             <!--Product Section with Search-->
+             <section id="products" class="product-section">
+                <h2>Our Products</h2>
+                <input type="text" id="searchInput" placeholder="search products..." />
+                <div id="productGrid" class="product-grid"></div>
+             </section>
+             <!--Contact Section-->
+             <section id="contact" class="contact-section">
+                <h2>Contact Us</h2>
+                <form>
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+        
+             </section>
+        </section>
+        <!--section 2: Cart Overlay-->
+        <section id="cartSection">
+            <!--Cart Icon (fixed or floating)-->
+            <div class="cart-icon" id="cartIcon">
+                🛒 <span id="cartCount">0</span>
+            </div>
+
+            <!--hidden Cart Page-->
+            <div id="cartPage" class="cart-page hidden">
+                <h2> Your Cart</h2>
+                <div id="cartItems"></div>
+                <p id="totalAmount">Total: $0.00</p>
+                <button id="checkoutBtn">Checkout</button>
+                <button id="closeCart">Close</button>
+            </div>
+
+        </section>
+
+    </body>
+
+</html>
